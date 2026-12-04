@@ -8,7 +8,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_SmithingGoods</li>
@@ -92,7 +91,6 @@
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
         </facilities>
         <affected>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="cixwow.helixiengasproduction">VFE_TableSmithyLargeGas</li>
             <li MayRequire="vanillaexpanded.helixiengas">VHGE_GasPoweredSmithy</li>
@@ -119,6 +117,10 @@
             <li MayRequire="xercaine.furniture.small">XER_SmallElectricSmithy</li>
             <li MayRequire="xercaine.furniture.small">XER_MediumFueledSmithy</li>
             <li MayRequire="xercaine.furniture.small">XER_MediumElectricSmithy</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances">CA_ChemfuelSmithy</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VFEProduction">CE_FueledSmithyLarge</li>
+            <li MayRequire="huxsby.chemfuelappliances">CA_ChemfuelSmithy</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VFEProduction">CE_FueledSmithyLarge</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

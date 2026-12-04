@@ -151,6 +151,16 @@
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.vcookehaute">XER_MediumElectricHauteSection</li>
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.vcooke">XER_SmallCondimentPrepTable</li>
             <li MayRequire="ods.tavern">Tav_Oven</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances">CE_ChemfuelStove</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VCookE">CE_ChemfuelDeepFrier</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VCookE">CE_ChemfuelGrill</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VCookE">CE_AirFryer</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VFEProduction">CA_ChemfuelStoveLarge</li>
+            <li MayRequire="huxsby.chemfuelappliances">CE_ChemfuelStove</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VCookE">CE_ChemfuelDeepFrier</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VCookE">CE_ChemfuelGrill</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VCookE">CE_AirFryer</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VFEProduction">CA_ChemfuelStoveLarge</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

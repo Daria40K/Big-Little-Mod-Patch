@@ -138,12 +138,14 @@
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
             <li MayRequire="kindseal.ufli,adaptive.storage.framework">UFLI_Bookshelf_AS</li>
             <li MayRequire="rpr13.smallfurniture">XER_SmallMultiAnalyzer</li>
+            <li MayRequire="nesi.rimvaliffarw">RVFFA_Nexus</li>
         </facilities>
         <affected>
             <li MayRequire="neronix17.outerrim.core">OuterRim_HypertechResearchBench</li>
             <li MayRequire="rimeffect.core">RE_SpacerTechResearchBench</li>
             <li MayRequire="mlie.unfurniture">SadjuukResearchAC</li>
             <li MayRequire="ludeon.rimworld">HiTechResearchBench</li>
+            <li MayRequire="nesi.rimvaliffarw">RVFFA_ResearchBench</li>
             <li MayRequire="mlie.hightechlaboratoryfacilities">LabStation</li>
             <li MayRequire="mlie.hightechlaboratoryfacilities">LabTerminal</li>
             <li MayRequire="dubwise.rimatomics">NuclearResearchBench</li>

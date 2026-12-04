@@ -18,7 +18,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_SmithingGoods</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_SmithingBoost</li>
@@ -39,6 +38,7 @@
             <li MayRequire="ludeon.rimworld">ToolCabinet</li>
             <li MayRequire="qx.astramilitarum">ManCogitator</li>
             <li MayRequire="elstrages.cyberneticstorm">CS_ReAnalyser</li>
+            <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="lyn.nto">LYN_Nanocabinet</li>
             <li MayRequire="arcjc007.wallstuff">WallToolBoard</li>
             <li MayRequire="oskarpotocki.vfe.medieval2">VFEM2_SmithingAnvil</li>
@@ -76,17 +76,6 @@
             <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
             <li MayRequire="hye.nto">LYN_Nanocabinet</li>
             <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-            <li MayRequire="lotr.menofthewest">LOTR_QuenchingBucket</li>
-            <li MayRequire="lotr.menofthewest">LOTR_QuenchingTrough</li>
-            <li MayRequire="lotr.menofthewest">LOTR_Grinder</li>
-            <li MayRequire="lotr.menofthewest">LOTR_Bellows</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcQuenchingBucket</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcGrindingWheel</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcBellows</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
             <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -94,7 +83,6 @@
         <affected>
             <li MayRequire="solaris.furniturebase">GL_FueledSmithy</li>
             <li MayRequire="solaris.furniturebase">GL_ElectricSmithy</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="cixwow.helixiengasproduction">VFE_TableSmithyLargeGas</li>
             <li MayRequire="vanillaexpanded.helixiengas">VHGE_GasPoweredSmithy</li>
             <li MayRequire="vanillaexpanded.vfeproduction">VFE_TableSmithyLarge</li>
@@ -112,8 +100,6 @@
             <li MayRequire="omni.smallworkbenches">Omni_ElectricSmithySmol</li>
             <li MayRequire="m3.continued.jangodsoul.theforge.anvil">JDSAnvil</li>
             <li MayRequire="vanillaexpanded.gravship">VGE_CompactSmithy</li>
-            <li MayRequire="lotr.menofthewest">LOTR_Anvil</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcAnvil</li>
             <li MayRequire="sharpie.eldenrima">ER_EldenForge</li>
             <li MayRequire="atrumchalybs.medievalchemfuel">GasSmithy</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallFueledSmithy</li>
@@ -124,6 +110,10 @@
             <li MayRequire="rpr13.smallfurniture">XER_SmallElectricSmithy</li>
             <li MayRequire="rpr13.smallfurniture">XER_MediumFueledSmithy</li>
             <li MayRequire="rpr13.smallfurniture">XER_MediumElectricSmithy</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances">CA_ChemfuelSmithy</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances,VanillaExpanded.VFEProduction">CE_FueledSmithyLarge</li>
+            <li MayRequire="huxsby.chemfuelappliances">CA_ChemfuelSmithy</li>
+            <li MayRequire="huxsby.chemfuelappliances,VanillaExpanded.VFEProduction">CE_FueledSmithyLarge</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

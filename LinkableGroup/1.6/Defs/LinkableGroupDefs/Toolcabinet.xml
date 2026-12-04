@@ -8,7 +8,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_UniversalCabinet</li>
@@ -58,7 +57,6 @@
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
         </facilities>
         <affected>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_FormingWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="vanillaexpanded.recycling">VRecyclingE_RecyclingWorkbench</li>
@@ -131,6 +129,7 @@
             <li MayRequire="xercaine.furniture.small">XER_MediumElectricCrematorium</li>
             <li MayRequire="cn.moreusefulmaterials">MUM_MaterialsWorkshop</li>
             <li MayRequire="ods.tavern">Tav_TableDecor</li>
+            <li MayRequire="huxsby.chemfuelappliances">CA_ChemfuelCrematorium</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

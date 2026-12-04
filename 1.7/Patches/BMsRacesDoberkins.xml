@@ -168,6 +168,7 @@
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="kindseal.ufli,adaptive.storage.framework">UFLI_Bookshelf_AS</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallMultiAnalyzer</li>
+                        <li MayRequire="nesi.rimvaliffarw">RVFFA_Nexus</li>
                     </value>
                 </li>
             </operations>

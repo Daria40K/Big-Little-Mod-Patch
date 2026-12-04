@@ -41,6 +41,12 @@
             <li MayRequire="rpr13.smallfurniture">XER_MediumBrewery</li>
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.vbrewe">XER_SmallTableBar</li>
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.vbrewe">XER_MediumTableBar</li>
+            <li MayRequire="rad.rimpunk.kitsumi,VanillaExpanded.VBrewECandT">RAD_Kitsumi_CoffeeMachine</li>
+            <li MayRequire="rad.rimpunk.greycorp,VanillaExpanded.VBrewECandT">RAD_GreyCorp_CoffeeMachine</li>
+            <li MayRequire="rad.rimpunk.mbatha,VanillaExpanded.VBrewECandT">RAD_Mbatha_CoffeeMachine</li>
+            <li MayRequire="rad.rimpunk.reichmann,VanillaExpanded.VBrewECandT">RAD_Furniture_ReichmannCoffeeMachine</li>
+            <li MayRequire="rad.rimpunk.twinn,VanillaExpanded.VBrewECandT">RAD_Twinn_CoffeeMachine</li>
+            <li MayRequire="rad.rimpunk.zhong,VanillaExpanded.VBrewECandT">RAD_Zhong_CoffeeMachine</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

@@ -8,7 +8,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_SmelterGoods</li>
@@ -83,7 +82,6 @@
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
         </facilities>
         <affected>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="daylight.rlesexpansionproductps">RLE_SmelterTable</li>
             <li MayRequire="vanillaexpanded.helixiengas">VHGE_GasPoweredSmelter</li>
@@ -129,6 +127,8 @@
             <li MayRequire="xercaine.furniture.small">XER_MediumElectricSmelter</li>
             <li MayRequire="redacted.segmentum.childrenoftheomnissiah,vanillaexpanded.vchemfuele">Seg_COTO_CeramiteFurnaceChemfuel</li>
             <li MayRequire="redacted.segmentum.childrenoftheomnissiah">Seg_COTO_CeramiteFurnaceHelixien</li>
+            <li MayRequire="jabberwocky887.chemfuelappliances">CA_ChemfuelSmelter</li>
+            <li MayRequire="huxsby.chemfuelappliances">CA_ChemfuelSmelter</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

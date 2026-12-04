@@ -14,7 +14,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Forge</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_FabricationBoost</li>
@@ -149,6 +148,7 @@
                         <li MayRequire="salvador143.mthings.medical">MThingsMedicalHealerStand</li>
                         <li MayRequire="tyll.valley">TY_A_XG_LBTreatmentStation_Building</li>
                         <li MayRequire="tyll.valley">TY_A_XG_MedicalStation</li>
+                        <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedVitalsmonitor</li>
                     </value>
                 </li>
                 <li Class="PatchOperationAdd">
@@ -158,7 +158,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Forge</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_TailorGoods</li>

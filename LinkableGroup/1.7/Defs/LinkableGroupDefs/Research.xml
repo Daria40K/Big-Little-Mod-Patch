@@ -46,8 +46,6 @@
             <li MayRequire="gloomy.furniture.continued">RGK_SimpleResearchBench</li>
             <li MayRequire="omni.smallworkbenches">Omni_SimpleResearchBenchSmol</li>
             <li MayRequire="sxatter.smallresearchbench">SmallSimpleResearchBench</li>
-            <li MayRequire="lotr.menofthewest">LOTR_HumanResearchBenchSimple</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcResearchBench</li>
             <li MayRequire="xercaine.tribal.furniture">XER_TribalResearchBench</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallSimpleResearchBench</li>
             <li MayRequire="xercaine.furniture.small">XER_MediumSimpleResearchBench</li>

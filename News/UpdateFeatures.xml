@@ -999,4 +999,11 @@
 		<assemblyVersion>6.2.0</assemblyVersion>
 		<content>Added support for Tavern</content>
 	</HugsLib.UpdateFeatureDef>
+
+	<!-- v6.3.0 -->
+	<HugsLib.UpdateFeatureDef ParentName="UpdateFeatureBase">
+		<defName>BigLittleModPatch_6_3_0</defName>
+		<assemblyVersion>6.3.0</assemblyVersion>
+		<content>Added support for Automated Medical System - 自动化医疗系统, Chemfuel Appliances Expanded (Continued), hemfuel Appliances (forked), RimPunk Furniture - GreyCorp, RimPunk Furniture - Kitsumi, RimPunk Furniture - Mbatha, RimPunk Furniture - Reclaimed, RimPunk Furniture - Reichmann, RimPunk Furniture - Twinn, RimPunk Furniture - Zhong, Tech Furniture|Updated support for RimVali: Far From Avalon</content>
+	</HugsLib.UpdateFeatureDef>
 </Defs>

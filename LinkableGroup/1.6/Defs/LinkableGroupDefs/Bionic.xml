@@ -8,7 +8,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_FabricationBoost</li>
@@ -79,7 +78,6 @@
         </facilities>
         <affected>
             <li MayRequire="daniledman.mechalitcore">MechaLab</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="wvc.sergkart.ultraexpansion">WVC_Ultra_WorkBenches_Implants</li>
             <li MayRequire="vanillaexpanded.vgeneticse">GR_TissueGrinder</li>

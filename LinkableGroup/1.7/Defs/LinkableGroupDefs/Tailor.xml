@@ -18,7 +18,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_TailorGoods</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_TailorBoost</li>
@@ -70,10 +69,6 @@
             <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
             <li MayRequire="hye.nto">LYN_Nanocabinet</li>
             <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
             <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -81,7 +76,6 @@
         <affected>
             <li MayRequire="solaris.furniturebase">GL_HandTailoringBench</li>
             <li MayRequire="solaris.furniturebase">GL_ElectricTailoringBench</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="vanillaexpanded.vfeproduction">VFE_TableTailorLarge</li>
             <li MayRequire="dismarzero.vgp.vgpgardenfabrics">TableLoom</li>
             <li MayRequire="dismarzero.vgp.vgpgardenfabrics">TableElecLoom</li>
@@ -121,6 +115,7 @@
             <li MayRequire="rpr13.smallfurniture">XER_SmallElectricTailoringBench</li>
             <li MayRequire="rpr13.smallfurniture">XER_MediumHandTailoringBench</li>
             <li MayRequire="rpr13.smallfurniture">XER_MediumElectricTailoringBench</li>
+            <li MayRequire="nesi.rimvaliffarw">RVFFA_NanoLoom</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

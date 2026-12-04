@@ -59,6 +59,7 @@
             <li MayRequire="salvador143.mthings.medical">MThingsMedicalHealerStand</li>
             <li MayRequire="tyll.valley">TY_A_XG_LBTreatmentStation_Building</li>
             <li MayRequire="tyll.valley">TY_A_XG_MedicalStation</li>
+            <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedVitalsmonitor</li>
         </facilities>
         <affected>
             <li MayRequire="rimeffect.core">RE_PrefabMedicalBed</li>
@@ -111,6 +112,7 @@
             <li MayRequire="jtc.grineerfurniture">AlloyHospitalBed</li>
             <li MayRequire="dragonking.dragonsoresutilities">LoveliHospitalBed</li>
             <li MayRequire="salvador143.mthings.medical">MThingsGeysersCoreHealingCot</li>
+            <li MayRequire="rimmod.automatedmedicalsystem">AMS_AutomatedMedicalBed</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

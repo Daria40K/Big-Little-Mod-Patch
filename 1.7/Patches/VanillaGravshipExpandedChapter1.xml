@@ -222,11 +222,6 @@
                         <li MayRequire="vanillaexpanded.vfespacer">VFES_Table_IlluminatedWardrobe</li>
                         <li MayRequire="vanillaexpanded.vfecore">VFE_CoffeeTable</li>
                         <li MayRequire="vanillaexpanded.vfecore">VFE_RoyalWardrobe</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcCloset</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcDresser</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcEndTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcChest1x1c</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcChest1x2c</li>
                         <li MayRequire="jtc.grineerfurniture">GrineerWallLamp</li>
                         <li MayRequire="kindseal.ufli">UFLI_CabinetF</li>
                         <li MayRequire="widgelem.lavenderandsleep">LavenderDiffuser</li>
@@ -262,6 +257,23 @@
                         <li MayRequire="ods.tavern">Tav_Dresser</li>
                         <li MayRequire="ods.tavern">Tav_Wardrobe</li>
                         <li MayRequire="ods.tavern">Tav_1x1Wardrobe</li>
+                        <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_EndTable</li>
+                        <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_Dresser</li>
+                        <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_EndTable</li>
+                        <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_Dresser</li>
+                        <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_BedsideCabinet</li>
+                        <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_IndustrialDresser</li>
+                        <li MayRequire="rad.rimpunk.reclaimed">RAD_Industrial_PatchworkEndTable</li>
+                        <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_EndTable</li>
+                        <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_Dresser</li>
+                        <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_EndTable</li>
+                        <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_Dresser</li>
+                        <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_EndTable</li>
+                        <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_Dresser</li>
+                        <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedDresser</li>
+                        <li MayRequire="wallmounted.functionfurniture,ludeon.rimworld.ideology">WMFF_WallMountedSleepAccelerator</li>
+                        <li MayRequire="baolei.elegantinteriors">EI_EndTable</li>
+                        <li MayRequire="baolei.elegantinteriors">EI_Dresser</li>
                     </value>
                 </li>
                 <li Class="PatchOperationAdd">
@@ -326,7 +338,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_DrugLabGoods</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_DrugLabBoost</li>
@@ -385,10 +396,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -411,7 +418,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_FabricationBoost</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_UniversalCabinet</li>
@@ -431,6 +437,7 @@
                         <li>ToolCabinet</li>
                         <li MayRequire="qx.astramilitarum">ManCogitator</li>
                         <li MayRequire="elstrages.cyberneticstorm">CS_ReAnalyser</li>
+                        <li MayRequire="neronix17.outland.core">Outland_Forge</li>
                         <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_GarageCabinet</li>
                         <li MayRequire="grimworld.core">GW_VehicleToolCabinet</li>
                         <li MayRequire="lyn.nto">LYN_Nanocabinet</li>
@@ -466,15 +473,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingBucket</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingTrough</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_Grinder</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcQuenchingBucket</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcGrindingWheel</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -498,7 +496,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_MachiningGoods</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_MachiningBoost</li>
@@ -519,6 +516,7 @@
                         <li>ToolCabinet</li>
                         <li MayRequire="qx.astramilitarum">ManCogitator</li>
                         <li MayRequire="elstrages.cyberneticstorm">CS_ReAnalyser</li>
+                        <li MayRequire="neronix17.outland.core">Outland_Forge</li>
                         <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_GarageCabinet</li>
                         <li MayRequire="grimworld.core">GW_VehicleToolCabinet</li>
                         <li MayRequire="lyn.nto">LYN_Nanocabinet</li>
@@ -553,15 +551,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingBucket</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingTrough</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_Grinder</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcQuenchingBucket</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcGrindingWheel</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -626,6 +615,7 @@
                         <li MayRequire="salvador143.mthings.medical">MThingsMedicalHealerStand</li>
                         <li MayRequire="tyll.valley">TY_A_XG_LBTreatmentStation_Building</li>
                         <li MayRequire="tyll.valley">TY_A_XG_MedicalStation</li>
+                        <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedVitalsmonitor</li>
                     </value>
                 </li>
                 <li Class="PatchOperationAdd">
@@ -645,7 +635,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_SmithingGoods</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_SmithingBoost</li>
@@ -666,6 +655,7 @@
                         <li>ToolCabinet</li>
                         <li MayRequire="qx.astramilitarum">ManCogitator</li>
                         <li MayRequire="elstrages.cyberneticstorm">CS_ReAnalyser</li>
+                        <li MayRequire="neronix17.outland.core">Outland_Forge</li>
                         <li MayRequire="lyn.nto">LYN_Nanocabinet</li>
                         <li MayRequire="arcjc007.wallstuff">WallToolBoard</li>
                         <li MayRequire="oskarpotocki.vfe.medieval2">VFEM2_SmithingAnvil</li>
@@ -703,17 +693,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingBucket</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_QuenchingTrough</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_Grinder</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_Bellows</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcQuenchingBucket</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcGrindingWheel</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcBellows</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -736,7 +715,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_TailorGoods</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_TailorBoost</li>
@@ -788,10 +766,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>
@@ -814,7 +788,6 @@
                         <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
                         <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-                        <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
                         <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
                         <li MayRequire="daylight.wbsmorelinkf">Link_UniversalCabinet</li>
                         <li MayRequire="daylight.rlesexpansionproductps">RLE_AuxiliaryCoolingUnit</li>
@@ -863,10 +836,6 @@
                         <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
                         <li MayRequire="hye.nto">LYN_Nanocabinet</li>
                         <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-                        <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-                        <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
                         <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
                         <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
                         <li MayRequire="rpr13.smallfurniture">XER_SmallToolCabinet</li>

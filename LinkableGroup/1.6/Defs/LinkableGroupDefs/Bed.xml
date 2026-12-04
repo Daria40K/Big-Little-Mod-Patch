@@ -228,6 +228,25 @@
             <li MayRequire="ods.tavern">Tav_Dresser</li>
             <li MayRequire="ods.tavern">Tav_Wardrobe</li>
             <li MayRequire="ods.tavern">Tav_1x1Wardrobe</li>
+            <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_EndTable</li>
+            <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_Dresser</li>
+            <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_EndTable</li>
+            <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_Dresser</li>
+            <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_BedsideCabinet</li>
+            <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_IndustrialDresser</li>
+            <li MayRequire="rad.rimpunk.reclaimed">RAD_Industrial_PatchworkEndTable</li>
+            <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_EndTable</li>
+            <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_Dresser</li>
+            <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_EndTable</li>
+            <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_Dresser</li>
+            <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_EndTable</li>
+            <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_Dresser</li>
+            <li MayRequire="codex.warmwoodfurniture">TECH_EndTable</li>
+            <li MayRequire="codex.warmwoodfurniture">TECH_Dresser</li>
+            <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedDresser</li>
+            <li MayRequire="wallmounted.functionfurniture,ludeon.rimworld.ideology">WMFF_WallMountedSleepAccelerator</li>
+            <li MayRequire="baolei.elegantinteriors">EI_EndTable</li>
+            <li MayRequire="baolei.elegantinteriors">EI_Dresser</li>
         </facilities>
         <affected>
             <li MayRequire="heis.edo.themed.expansion">HS_RoughFuton</li>
@@ -361,6 +380,22 @@
             <li MayRequire="dorian00.polyrepairbed">LMGG_Thing_RepairTripleBed</li>
             <li MayRequire="dorian00.polyrepairbed">LMGG_Thing_RepairQuadBed</li>
             <li MayRequire="ods.tavern">Tav_BasicBedBase</li>
+            <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_SingleBed</li>
+            <li MayRequire="rad.rimpunk.zhong">RAD_Zhong_DoubleBed</li>
+            <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_SingleBed</li>
+            <li MayRequire="rad.rimpunk.twinn">RAD_Twinn_DoubleBed</li>
+            <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_ShelterBed</li>
+            <li MayRequire="rad.rimpunk.reichmann">RAD_Industrial_ShelterDoubleBed</li>
+            <li MayRequire="rad.rimpunk.reclaimed">RAD_Industrial_PatchworkBed</li>
+            <li MayRequire="rad.rimpunk.reclaimed">RAD_Industrial_PatchworkDoubleBed</li>
+            <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_SingleBed</li>
+            <li MayRequire="rad.rimpunk.mbatha">RAD_Mbatha_DoubleBed</li>
+            <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_SingleBed</li>
+            <li MayRequire="rad.rimpunk.kitsumi">RAD_Kitsumi_DoubleBed</li>
+            <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_SingleBed</li>
+            <li MayRequire="rad.rimpunk.greycorp">RAD_GreyCorp_DoubleBed</li>
+            <li MayRequire="codex.warmwoodfurniture">TECH_Bed</li>
+            <li MayRequire="codex.warmwoodfurniture">TECH_DoubleBed</li>
         </affected>
     </LinkableGroupDef>
 </Defs>

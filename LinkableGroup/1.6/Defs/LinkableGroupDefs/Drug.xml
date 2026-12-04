@@ -8,7 +8,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_DrugLabGoods</li>
@@ -74,7 +73,6 @@
         </facilities>
         <affected>
             <li MayRequire="xavior.glittertech">PharmaTable</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="vanillaexpanded.vfeproduction">VFE_TableDrugLabElectric</li>
             <li MayRequire="mlie.tinyworkbenchs">TWB_DrugLabMini</li>

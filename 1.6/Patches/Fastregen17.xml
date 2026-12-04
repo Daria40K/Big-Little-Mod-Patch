@@ -110,6 +110,7 @@
                         <li MayRequire="salvador143.mthings.medical">MThingsMedicalHealerStand</li>
                         <li MayRequire="tyll.valley">TY_A_XG_LBTreatmentStation_Building</li>
                         <li MayRequire="tyll.valley">TY_A_XG_MedicalStation</li>
+                        <li MayRequire="wallmounted.functionfurniture">WMFF_WallMountedVitalsmonitor</li>
                     </value>
                 </li>
             </operations>

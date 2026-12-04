@@ -67,10 +67,6 @@
             <li MayRequire="xion.moretoolboxes">T5ToolCabinet</li>
             <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
             <li MayRequire="hye.nto">LYN_Nanocabinet</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
             <li MayRequire="xercaine.furniture.small,OskarPotocki.VanillaVehiclesExpanded">XER_SmallGarageCabinet</li>

@@ -18,7 +18,6 @@
             <li MayRequire="4loris4.morelinkables">ToolCabinetA</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetB</li>
             <li MayRequire="4loris4.morelinkables">ToolCabinetC</li>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_Grindstone</li>
             <li MayRequire="daylight.wbsmorelinkf">Link_UniversalCabinet</li>
             <li MayRequire="daylight.rlesexpansionproductps">RLE_PowerStabilizer</li>
@@ -60,10 +59,6 @@
             <li MayRequire="xion.moretoolboxes">T6ToolCabinet</li>
             <li MayRequire="hye.nto">LYN_Nanocabinet</li>
             <li MayRequire="daylight.lrultimatematt">RLELink_AICoreOperator</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolRack</li>
-            <li MayRequire="lotr.menofthewest">LOTR_ToolTable</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolRack</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcToolTable</li>
             <li MayRequire="xercaine.furniture.small">XER_SmallToolCabinet</li>
             <li MayRequire="suixiexiaoyou.universalworkcenter">UniversalWorkCenter</li>
             <li MayRequire="xercaine.furniture.small,OskarPotocki.VanillaVehiclesExpanded">XER_SmallGarageCabinet</li>
@@ -71,7 +66,6 @@
             <li MayRequire="rpr13.smallfurniture,OskarPotocki.VanillaVehiclesExpanded">XER_SmallGarageCabinet</li>
         </facilities>
         <affected>
-            <li MayRequire="neronix17.outland.core">Outland_BasicWorkbench</li>
             <li MayRequire="neronix17.outland.core">Outland_FormingWorkbench</li>
             <li MayRequire="vanillaexpanded.recycling">VRecyclingE_RecyclingWorkbench</li>
             <li MayRequire="vanillaexpanded.recycling">VRecyclingE_ElectricRecyclingWorkbench</li>
@@ -97,7 +91,6 @@
             <li MayRequire="mlie.xndcarpentertables">TableCarpenter</li>
             <li MayRequire="mlie.weaponsofthegods">DarkProd</li>
             <li MayRequire="oskarpotocki.vfe.pirates">VFEP_WarcasketFoundry</li>
-            <li MayRequire="neronix17.outland.core">Outland_Forge</li>
             <li MayRequire="oskarpotocki.vfe.classical">VFEC_CraftingBench</li>
             <li MayRequire="jangodsoul.fallout.nukacola">Fallout_Cola_Station</li>
             <li MayRequire="mfmfwolf.edfii.edf">EDF_Workstation</li>
@@ -128,8 +121,6 @@
             <li MayRequire="ellit.archeology">EL_ArchBench</li>
             <li MayRequire="alexprotopopov.vaultsofvagararmsub">VOV_ArtificerBench</li>
             <li MayRequire="mlie.coalexpanded">CoalCrematorium</li>
-            <li MayRequire="lotr.menofthewest">LOTR_Workbench</li>
-            <li MayRequire="lotr.shadowoftheeast">LOTR_OrcWorkbench</li>
             <li MayRequire="cb745.overpoweredgaming">CB745_BuildingBaseFour</li>
             <li MayRequire="soa.compactworkbenches">SOA_CompactCarvingBench</li>
             <li MayRequire="soa.compactworkbenches,vanillaexpanded.recycling">SOA_CompactRecyclingBench</li>
@@ -146,6 +137,7 @@
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.recycling">XER_SmallElectricRecyclingWorkbench</li>
             <li MayRequire="rpr13.smallfurniture,vanillaexpanded.recycling">XER_MediumElectricRecyclingWorkbench</li>
             <li MayRequire="ods.tavern">Tav_TableDecor</li>
+            <li MayRequire="huxsby.chemfuelappliances">CA_ChemfuelCrematorium</li>
         </affected>
     </LinkableGroupDef>
 </Defs>
